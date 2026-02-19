@@ -8,7 +8,7 @@ Ayush - Assigned with the description of the product of the SRS ; to focus on th
 02/06/2026
 <br><br>
 Niraj - Assigned with the functional requirements of the application. <br>
-Ayush - Assigned with the non functional requirements of the application
+Ayush - Assigned with the non functional requirements of the application <br>
 Rohan - Assigned with the External Interface Requirements: Described the main pages and screens for Buyers, Sellers, and Admins, and explained how the system should respond when users click buttons, submit forms, or interact with products.
 <br><br>
 02/18/2026
