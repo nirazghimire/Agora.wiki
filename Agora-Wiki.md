@@ -13,7 +13,7 @@ Rohan - Assigned with the External Interface Requirements: Described the main pa
 <br><br>
 02/18/2026
 <br><br>
-Niraj - updated the progress on individual assignments of use case diagrams etc . Assigned with the drawing of the high level architectural diagram of the application.
+Niraj - updated the progress on individual assignments of use case diagrams etc . Assigned with the drawing of the high level architectural diagram of the application. <br>
 Ayush - posted the progress on individual diagrams like use case digrams, scenario modeling etc. Assigned with the drawing the UML class diagram and database modeling of the application.
 <br><br>
 
