@@ -17,8 +17,8 @@ Niraj - updated the progress on individual assignments of use case diagrams etc 
 Ayush - posted the progress on individual diagrams like use case digrams, scenario modeling etc. Assigned with the drawing the UML class diagram and database modeling of the application.
 <br><br>
 02/19/2026
-<br>
-Ayush - done with the UML class diagram and database modeling of the application. assigned with a part of component level diagram of the application <br><br>
+<br><br>
+Ayush - done with the UML class diagram and database modeling of the application. assigned with a part of component level diagram of the application <br>
 Niraj - partly done with the high level architectural diagram. assigned rest of the part of component level diagram of the appilcation
 <br><br>
 
