@@ -22,18 +22,14 @@ Rohan - Assigned with admin diagrams
 <br><br>
 Ayush - done with the UML class diagram and database modeling of the application. assigned with a part of component level diagram of the application <br>
 Niraj - partly done with the high level architectural diagram. assigned rest of the part of component level diagram of the appilcation
-
 Rohan - assigned with admin high level diagrams. Done with Admin skeleton page
-
 <br><br>
-
 04/7/2026
 <br><br>
 Ayush - Assigned forgot password, reviews system
 Niraj - Assigned RSS feed, approval/denial notification, seller profile
 Rohan - Assigned admin panel implementation
 <br><br>
-
 04/20/2026
 <br><br>
 Ayush - Implemented forgot password, reviews system, and overall design of the buyer.
