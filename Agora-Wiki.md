@@ -26,13 +26,13 @@ Rohan - assigned with admin high level diagrams. Done with Admin skeleton page
 <br><br>
 04/7/2026
 <br><br>
-Ayush - Assigned forgot password, reviews system
+Ayush - Assigned forgot password, reviews system <br>
 Niraj - Assigned RSS feed, approval/denial notification, seller profile
 Rohan - Assigned admin panel implementation
 <br><br>
 04/20/2026
 <br><br>
-Ayush - Implemented forgot password, reviews system, and overall design of the buyer.
+Ayush - Implemented forgot password, reviews system, and overall design of the buyer.<br>
 Niraj - Implemented compare feature, RSS feed, approval/denial notification, seller profile
 Rohan - Implemented admin panel
 <br><br>
