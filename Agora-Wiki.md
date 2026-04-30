@@ -36,4 +36,8 @@ Ayush - Implemented forgot password, reviews system, and overall design of the b
 Niraj - Implemented compare feature, RSS feed, approval/denial notification, seller profile. <br>
 Rohan - Implemented admin panel
 <br><br>
+04/28/2026
+Ayush - Implemented categories filtering systesm along with static security testing.<br>
+Niraj - Improved RSS feed <br>
+Rohan - Assigned admin oversight panel!
 
