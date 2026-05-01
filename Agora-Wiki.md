@@ -26,9 +26,9 @@ Rohan - assigned with admin high level diagrams. Done with Admin skeleton page
 <br><br>
 
 03/14/2025=6
-Ayush - Started working on the buyer skeleton
-Niraj - Started working on the seller skeleton
-Rohan - Started working on the admin skeleton
+Ayush - Started working on the buyer skeleton. <br>
+Niraj - Started working on the seller skeleton. <br>
+Rohan - Started working on the admin skeleton. <br>
 <br><br>
 04/7/2026
 <br><br>
