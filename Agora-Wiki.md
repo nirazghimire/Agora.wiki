@@ -24,6 +24,12 @@ Ayush - done with the UML class diagram and database modeling of the application
 Niraj - partly done with the high level architectural diagram. assigned rest of the part of component level diagram of the appilcation
 Rohan - assigned with admin high level diagrams. Done with Admin skeleton page
 <br><br>
+
+03/14/2025=6
+Ayush - Started working on the buyer skeleton
+Niraj - Started working on the seller skeleton
+Rohan - Started working on the admin skeleton
+<br><br>
 04/7/2026
 <br><br>
 Ayush - Assigned forgot password, reviews system <br>
