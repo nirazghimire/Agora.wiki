@@ -52,7 +52,7 @@ Rohan - Implemented admin panel
 <br><br>
 04/28/2026
 <br><br>
-Ayush - Implemented categories filtering systesm along with static security testing.<br>
+Ayush - Implemented categories filtering systems along with static security testing.<br>
 Niraj - Improved RSS feed <br>
 Rohan - Assigned admin oversight panel!
 
