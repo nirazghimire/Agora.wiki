@@ -30,6 +30,14 @@ Ayush - Started working on the buyer skeleton. <br>
 Niraj - Started working on the seller skeleton. <br>
 Rohan - Started working on the admin skeleton. <br>
 <br><br>
+
+03/29/2026
+<br><br>
+Ayush - Buyer page almost ready.<br>
+Niraj - Seller page almost ready + meeting with TA for further guidance.<br>
+Rohan - Admin page to be finished by this week.<br>
+<br><br>
+
 04/7/2026
 <br><br>
 Ayush - Assigned forgot password, reviews system <br>
